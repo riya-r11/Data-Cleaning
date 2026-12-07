@@ -117,13 +117,11 @@ Through this project, I practised:
 ```text
 audible_Power_Query/
 │
-├── Dataset/
-│   └── audible_uncleaned.csv
+├── audible_uncleaned.csv 
 │
-├── Output/
-│   └── audible_cleaned_data.xlsx
+├── audible_cleaned_data.xlsx    
 │
-└── README.md
+└── readme.md
 ```
 
 
